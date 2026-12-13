@@ -1,0 +1,259 @@
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+
+  z-index: 900;
+
+  width: 260px;
+  height: 100vh;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 24px 16px;
+
+  background: linear-gradient(
+    180deg,
+    var(--color-sidebar-start) 0%,
+    var(--color-sidebar-end) 100%
+  );
+
+  color: var(--color-sidebar-text);
+
+  border-right: 1px solid var(--color-sidebar-border);
+
+  overflow-y: auto;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+/* =========================
+   BRAND SECTION
+========================= */
+
+.sidebar__brand {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+  margin-bottom: 36px;
+  padding: 0 5px;
+}
+
+.sidebar__logo {
+  width: 38px;
+  height: 38px;
+
+  display: grid;
+  place-items: center;
+
+  flex-shrink: 0;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #6558e8,
+    #a99cff
+  );
+
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.sidebar__name {
+  flex: 1;
+
+  color: var(--color-sidebar-text);
+
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+}
+
+.sidebar__close {
+  display: none;
+
+  border: none;
+  background: transparent;
+
+  color: var(--color-sidebar-text);
+
+  cursor: pointer;
+}
+
+/* =========================
+   NAVIGATION HEADING
+========================= */
+
+.sidebar__section {
+  margin: 0 0 14px 10px;
+
+  color: var(--color-sidebar-muted);
+
+  font-size: 11px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+
+/* =========================
+   NAVIGATION LIST
+========================= */
+
+.sidebar__nav {
+  list-style: none;
+
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+}
+
+.sidebar__nav li {
+  margin: 0;
+}
+
+/* Individual navigation link */
+
+.sidebar__link {
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  width: 100%;
+  min-height: 45px;
+  box-sizing: border-box;
+
+  padding: 11px 12px;
+
+  border-left: 3px solid transparent;
+  border-radius: 7px;
+
+  color: var(--color-sidebar-text);
+
+  font-size: 14px;
+  font-weight: 500;
+
+  text-decoration: none;
+
+  transition:
+    background 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease;
+}
+
+.sidebar__link:hover {
+  background: var(--color-sidebar-hover-bg);
+  color: var(--color-sidebar-hover-text);
+}
+
+.sidebar__link--active {
+  background: var(--color-sidebar-active-bg);
+
+  border-left-color: var(--color-sidebar-active-border);
+
+  color: var(--color-sidebar-active-text);
+  font-weight: 600;
+}
+
+.sidebar__link--active svg {
+  color: var(--color-sidebar-active-icon);
+}
+
+/* =========================
+   LOGOUT
+========================= */
+
+.sidebar__logout {
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  width: 100%;
+  margin-top: auto;
+  padding: 13px 12px;
+
+  border: none;
+  border-radius: 7px;
+
+  background: transparent;
+  color: var(--color-sidebar-logout);
+
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+
+  cursor: pointer;
+
+  transition: background 180ms ease;
+}
+
+.sidebar__logout:hover {
+  background: var(--color-sidebar-logout-hover);
+}
+
+/* =========================
+   MOBILE OVERLAY
+========================= */
+
+.sidebar-overlay {
+  display: none;
+}
+
+/* =========================
+   RESPONSIVE DRAWER
+========================= */
+
+@media (max-width: 900px) {
+  .sidebar {
+    transform: translateX(-105%);
+    visibility: hidden;
+
+    transition:
+      transform 220ms ease,
+      visibility 220ms ease;
+
+    box-shadow: 8px 0 30px rgba(0, 0, 0, 0.2);
+  }
+
+  .sidebar.sidebar--open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .sidebar__close {
+    display: grid;
+    place-items: center;
+  }
+
+  .sidebar-overlay {
+    display: block;
+
+    position: fixed;
+    inset: 0;
+
+    z-index: 890;
+
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    background: rgba(0, 0, 0, 0.55);
+  }
+}

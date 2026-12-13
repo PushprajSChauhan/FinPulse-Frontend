@@ -1,0 +1,167 @@
+/* =================================
+   LIGHT THEME
+================================= */
+
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --color-app-bg: #f4f2fb;
+
+  --color-surface: #ffffff;
+  --color-surface-elevated: #ffffff;
+  --color-surface-muted: #f2effa;
+
+  --color-text: #29243f;
+  --color-text-muted: #77718b;
+
+  --color-border: #e6e1f0;
+
+  --color-primary: #7862d9;
+  --color-primary-dark: #5f49bd;
+
+  --color-success: #16a085;
+  --color-error: #dc4c64;
+  --color-warning: #d99128;
+
+  --shadow-card: 0 4px 12px rgba(31, 23, 63, 0.08);
+  --shadow-card-hover: 0 8px 24px rgba(31, 23, 63, 0.13);
+
+  /* Sidebar */
+  --color-sidebar-start: #f1edfb;
+  --color-sidebar-end: #e9e4f5;
+
+  --color-sidebar-text: #43395f;
+  --color-sidebar-muted: #77708f;
+
+  --color-sidebar-hover-bg: rgba(120, 98, 217, 0.10);
+  --color-sidebar-hover-text: #30264d;
+
+  --color-sidebar-active-bg: rgba(120, 98, 217, 0.16);
+  --color-sidebar-active-text: #4c379f;
+  --color-sidebar-active-border: #7862d9;
+  --color-sidebar-active-icon: #5f49bd;
+
+  --color-sidebar-logout: #c54862;
+  --color-sidebar-logout-hover: rgba(220, 76, 100, 0.12);
+
+  --color-sidebar-border: rgba(61, 45, 100, 0.12);
+}
+
+/* =================================
+   DARK THEME
+================================= */
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-app-bg: #111827;
+
+  --color-surface: #191a30;
+  --color-surface-elevated: #20213b;
+  --color-surface-muted: #292a46;
+
+  --color-text: #f5f6fa;
+  --color-text-muted: #a5a6bd;
+
+  --color-border: rgba(255, 255, 255, 0.09);
+
+  --color-primary: #a99cff;
+  --color-primary-dark: #b5a7ff;
+
+  --color-success: #42c7a4;
+  --color-error: #ff7084;
+  --color-warning: #f3b65c;
+
+  --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.2);
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.3);
+
+  /* Sidebar */
+  --color-sidebar-start: #202039;
+  --color-sidebar-end: #111827;
+
+  --color-sidebar-text: #b9b9cc;
+  --color-sidebar-muted: #9293af;
+
+  --color-sidebar-hover-bg: rgba(169, 156, 255, 0.10);
+  --color-sidebar-hover-text: #ffffff;
+
+  --color-sidebar-active-bg: rgba(101, 88, 232, 0.22);
+  --color-sidebar-active-text: #ffffff;
+  --color-sidebar-active-border: #a99cff;
+  --color-sidebar-active-icon: #c3b9ff;
+
+  --color-sidebar-logout: #f0a2ae;
+  --color-sidebar-logout-hover: rgba(220, 80, 100, 0.12);
+
+  --color-sidebar-border: rgba(255, 255, 255, 0.06);
+}
+
+/* =================================
+   GLOBAL THEME APPLICATION
+================================= */
+
+body {
+  background: var(--color-app-bg);
+  color: var(--color-text);
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+:root {
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  color: #f5f6fa;
+  background: #111827;
+
+  --color-primary: #6558e8;
+  --color-primary-dark: #5144c7;
+  --color-secondary: #a99cff;
+  --color-accent: #c3f36b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+}

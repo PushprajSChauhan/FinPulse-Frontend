@@ -1,0 +1,57 @@
+export const USER_NAV=[
+    {
+        label:"Dashboard",
+        route:"/dashboard",
+        icon:"dashboard",
+        mobile:true,
+        shortLabel:"Home"
+    },
+    {
+        label:"Transactions",
+        route:"/transactions",
+        icon:"wallet",
+        mobile:true
+    },
+    {
+        label:"Goals",
+        route:"/goals",
+        icon:"calendar",
+        mobile:true
+    },
+    {
+        label:"Debts",
+        route:"/debts",
+        icon:"landmark"
+    },
+    {
+        label:"Analytics",
+        route:"/spending-analysis",
+        icon:"chart"
+    },
+    {
+        label:"Goal Analysis",
+        route:"/goal-analysis",
+        icon:"target"
+    },
+    {
+        label:"Health Assessment",
+        route:"/financial-health",
+        icon:"heart"
+    },
+    {
+        label:"Risk Monitoring",
+        route:"/risk-monitoring",
+        icon:"alert"
+    },
+    {
+        label:"Alerts",
+        route:"/alerts",
+        icon:"bell",
+        mobile:true
+    },
+    {
+        label:"Profile",
+        route:"/profile",
+        icon:"user"
+    }
+]

@@ -1,0 +1,19 @@
+.avatar {
+  display: inline-grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    var(--color-primary, #6558E8),
+    var(--color-primary-dark, #5144C7)
+  );
+
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+
+  flex-shrink: 0;
+  user-select: none;
+}

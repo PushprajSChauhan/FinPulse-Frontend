@@ -1,0 +1,119 @@
+/* =========================
+   PAGE HEADER
+========================= */
+
+.placeholder-page__eyebrow {
+  color: var(--color-primary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.placeholder-page h1 {
+  margin: 12px 0;
+  color: var(--color-text);
+  font-size: clamp(28px, 4vw, 36px);
+}
+
+.placeholder-page__description {
+  color: var(--color-text-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =========================
+   PLACEHOLDER CARD
+========================= */
+
+.placeholder-page__card {
+  max-width: 650px;
+  margin-top: 30px;
+  padding: 28px;
+
+  background: var(--color-surface);
+  color: var(--color-text);
+
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-card);
+}
+
+/* Card heading */
+
+.placeholder-page__card h2 {
+  margin-bottom: 10px;
+  color: var(--color-text);
+}
+
+/* Card description */
+
+.placeholder-page__card p {
+  color: var(--color-text-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Card icon */
+
+.placeholder-page__icon {
+  color: var(--color-primary);
+  font-size: 32px;
+}
+
+/* Code snippet */
+
+.placeholder-page__card code {
+  display: inline-block;
+  padding: 6px 10px;
+
+  border-radius: 6px;
+
+  background: var(--color-surface-muted);
+  color: var(--color-primary-dark);
+
+  font-size: 12px;
+}
+
+.dashboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.dashboard-goal-progress {
+  margin-top: 0.25rem;
+}
+
+.dashboard-goal-progress__legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.dashboard-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+@media (max-width: 768px) {
+  .dashboard-stat-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+}
